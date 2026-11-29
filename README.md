@@ -11,7 +11,7 @@
 ## Key Features
 
 * **Data Ingestion & Telemetry:** Aggregates sensor data, weather feeds, soil metrics, and satellite imagery.
-* **Predictive Analytics:** [e.g., Yield forecasting, pest/disease risk modeling, irrigation scheduling].
+* **Predictive Analytics:** TDH and irrigation hydraulics, off-grid solar/LiFePO4 sizing, DEM terrain/slope analysis, and cyclone/rainfall tracking for Philippine farms.
 * **API & Integrations:** RESTful/GraphQL endpoints for connecting field hardware, mobile apps, and third-party agritech platforms.
 * **Modular Architecture:** Built for scalability across small-scale farms and enterprise agricultural operations.
 
@@ -19,10 +19,10 @@
 
 ## Architecture & Tech Stack
 
-* **Language / Framework:** [e.g., Python 3.11 / FastAPI / Node.js / Go]
-* **Database & Storage:** [e.g., PostgreSQL + TimescaleDB, PostGIS, Redis]
-* **ML / Data Processing:** [e.g., PyTorch, Scikit-learn, Pandas, GDAL]
-* **Infrastructure:** [e.g., Docker, Kubernetes, AWS/GCP]
+* **Language / Framework:** TypeScript / JavaScript, Node.js
+* **Database & Storage:** Client-side state and offline persistence (`localStorage` / `IndexedDB`) with JSON payloads
+* **ML / Data Processing:** GPS boundary mapping, DEM elevation/slope sampling, and weather/cyclone data helpers
+* **Infrastructure:** WSL2 (Linux), Git, and GitHub
 
 ```text
 AgriIntel-Core/
